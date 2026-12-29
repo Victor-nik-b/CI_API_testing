@@ -16,7 +16,7 @@ public class MobileBankApiTest {
                 .get("/demo/accounts")
                 .then()
                 .statusCode(200)
-                .body(matchesJsonSchemaInClasspath("account.schema.json"));
+                .body(matchesJsonSchemaInClasspath("accounts.schema.json"));
 
     }
 
