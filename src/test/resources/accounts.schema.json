@@ -20,7 +20,7 @@
         "type": "string",
         "minLength": 1,
         "anyOf": [
-          { "pattern": "Текущий зарплатный счет" },
+          { "pattern": "Текущий зарплатный счёт" },
           { "pattern": "Текущий счёт" } ]
       },
       "number": {
